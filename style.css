@@ -1578,3 +1578,20 @@ body, a, button, .slide-btn, .dot, .wa-send, .hero-cta, .cta-button, .nav-logo {
 .moirai-origin-insert:hover img {
   filter: grayscale(0.5) contrast(1.1);
 }
+
+
+/* Captured prototype imagery — kept separate from early concept art. */
+.gameplay-showcase { max-width:1100px; margin:0 auto; padding:5rem 2rem; }
+.gameplay-showcase > p { margin-bottom:2rem; }
+.gameplay-figure { margin:2rem 0 0; min-width:0; }
+.gameplay-figure img { width:100%; height:auto; display:block; border-radius:4px; }
+.gameplay-figure figcaption, .gameplay-credit { margin-top:.85rem; font-size:.78rem; color:var(--stone); display:flex; flex-wrap:wrap; gap:.3rem 1rem; justify-content:space-between; }
+.gameplay-figure figcaption a, .gameplay-credit a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+.gameplay-pair { display:grid; grid-template-columns:1fr 1.25fr; gap:1.5rem; }
+.gameplay-pair .gameplay-figure img { aspect-ratio:4/5; object-fit:cover; object-position:center 45%; }
+.gameplay-credit { display:block; }
+@media (max-width:680px) {
+  .gameplay-showcase { padding:3rem 1.5rem; }
+  .gameplay-pair { grid-template-columns:1fr; gap:1rem; }
+  .gameplay-pair .gameplay-figure img { aspect-ratio:auto; object-fit:contain; }
+}
