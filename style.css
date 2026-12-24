@@ -1578,3 +1578,25 @@ body, a, button, .slide-btn, .dot, .wa-send, .hero-cta, .cta-button, .nav-logo {
 .moirai-origin-insert:hover img {
   filter: grayscale(0.5) contrast(1.1);
 }
+
+/* Approved original Unreal renders, presented without filters. */
+.feature-card-visual .original-render-frame img,
+.feature-card-visual:hover .original-render-frame img {
+  filter: none;
+  object-fit: cover;
+  transform: none;
+}
+.original-render-banner {
+  max-width:1100px;
+  margin:4rem auto;
+  padding:0 2rem;
+}
+.original-render-banner img {
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:4px;
+}
+@media (max-width:680px) {
+  .original-render-banner { margin:2rem auto; padding:0 1.5rem; }
+}
