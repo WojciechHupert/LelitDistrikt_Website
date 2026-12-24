@@ -178,6 +178,14 @@ document.addEventListener("DOMContentLoaded", (event) => {
   // 3. Expandable Elements (Roadmap & Diagram)
   const expandableItems = document.querySelectorAll('.node-content.expandable, .diagram-point.expandable');
   expandableItems.forEach(item => {
+    if (item.getAttribute('role') === 'button') {
+      item.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          item.click();
+        }
+      });
+    }
     item.addEventListener('click', () => {
       // If it's a diagram point, expand ALL diagram points in that section
       if (item.classList.contains('diagram-point')) {
@@ -190,6 +198,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
       } else {
         // Normal toggle for roadmap items
         item.classList.toggle('expanded');
+        if (item.hasAttribute('aria-expanded')) item.setAttribute('aria-expanded', String(item.classList.contains('expanded')));
       }
       
       // Refresh GSAP ScrollTrigger after the CSS transition completes

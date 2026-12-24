@@ -287,15 +287,22 @@
   }
 
   .cookie-consent-button,
-  .cookie-settings-button,
   .cookie-icon-button {
     width: 100%;
   }
 
   .cookie-settings-button {
     left: 1rem;
-    right: 1rem;
-    bottom: calc(1rem + 16rem);
+    right: auto;
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    width: auto;
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .cookie-consent-banner.is-visible ~ .cookie-settings-button,
+  .cookie-preferences-modal.is-visible ~ .cookie-settings-button {
+    visibility: hidden;
   }
 
   .cookie-toggle {

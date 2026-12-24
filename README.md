@@ -1,30 +1,19 @@
 # Lelit Distrikt
 
-Lelit Distrikt is an immersive social experiment and narrative exploration project preserved beneath a dome. 
+Lelit Distrikt is an independent free-form narrative game and interactive society simulation in active development by Wojciech Hupert / Shape Seeds. The Mediterranean-inspired district lies beneath a dome. The outside world collapsed; its residents were never told.
 
-## Project Overview
-This project investigates the intersection of AI, sociology, and digital ethics through a high-fidelity simulation. Residents live within an enclosed Mediterranean town, unaware that the outside world has collapsed. The player takes on the role of an observer, interacting with a persistent world and its inhabitants.
+## Website
+Live site: https://wojciechhupert.github.io/LelitDistrikt_Website/
 
-## Core Features
-- **Persistent Simulation**: A world that runs in real-time, even when the player is away.
-- **AI-Driven Narrative**: Integrated with advanced LLMs (ChatGPT API) for dynamic, emergent character interactions.
-- **Authored Characters**: Meet Auggie, the Philosopher, the Painter, and others with deep, interconnected histories.
-- **Technical Excellence**: Built with Unreal Engine 5 for high-fidelity visuals and immersive atmosphere.
+- index.html — game premise and overview
+- experience.html — player experience and design direction
+- story.html — current Lore6 central cast (six adults and Olivia)
+- tech.html — Unreal Engine 5, CPS and CPS Studio
+- pitch.html — project presentation (not a funding forecast or release commitment)
+- privacy.html — website tracking and contact disclosure
 
-## Website Structure
-- `index.html`: Home page and conceptual overview.
-- `experience.html`: Details on the immersive simulation and gameplay loop.
-- `story.html`: Introduction to the residents and narrative chapters.
-- `tech.html`: Technical architecture and AI integration details.
-- `pitch.html`: Business and creative pitch deck.
+CPS is the independent Context Propagation System for resident context, validated decisions and inspectable events. The existing Unreal bridge is being refined. Language model configurations can be local or hosted; do not promise universal offline operation, background runtime or platform support.
 
-## Technical Stack
-- **Engine**: Unreal Engine 5
-- **AI**: OpenAI ChatGPT API (Local LLM integration planned)
-- **Frontend**: HTML5, CSS3 (Vanilla), GSAP for animations.
+This is a static website (HTML/CSS/JavaScript), published via GitHub Pages on main. The former concept imagery, phone messaging concept and historical pitch are preserved in Git history/assets, not advertised as current gameplay.
 
-## Author
-**Wojciech Hupert** - [www.wojciechhupert.com](https://www.wojciechhupert.com)
-
-## License
-Copyright 2026 Wojciech Hupert // Shape Seeds. All rights reserved.
+Copyright 2026 Wojciech Hupert / Shape Seeds. All rights reserved.

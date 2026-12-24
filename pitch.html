@@ -3,26 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lelit Distrikt: Pitch | The Future of Narrative Simulation</title>
-  <meta name="description" content="A pitch for Lelit Distrikt: An innovative social experiment and immersive narrative project. Exploring the intersection of human memory and simulated reality." />
+  <title>Lelit Distrikt | Project Presentation</title>
+  <meta name="description" content="A presentation of Lelit Distrikt, an independent narrative game in Unreal Engine powered by CPS, including the setting, current prototype and development direction." />
   <meta name="keywords" content="Lelit Distrikt pitch, immersive storytelling, social simulation investment, digital ethics project" />
   <meta name="author" content="Wojciech Hupert" />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.lelitdistrikt.com/pitch.html" />
-  <meta property="og:title" content="Lelit Distrikt: Pitch" />
-  <meta property="og:description" content="Redefining presence and observation in a digital world." />
-  <meta property="og:image" content="https://www.lelitdistrikt.com/assets/img/refined/hero.png" />
+  <meta property="og:url" content="https://wojciechhupert.github.io/LelitDistrikt_Website/pitch.html" />
+  <meta property="og:title" content="Lelit Distrikt | Project Presentation" />
+  <meta property="og:description" content="A presentation of Lelit Distrikt, an independent narrative game in Unreal Engine powered by CPS, including the setting, current prototype and development direction." />
+  <meta property="og:image" content="https://wojciechhupert.github.io/LelitDistrikt_Website/assets/img/refined/hero.webp" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Lelit Distrikt - Pitch",
-    "description": "A business and creative pitch for the Lelit Distrikt project.",
-    "url": "https://www.lelitdistrikt.com/pitch.html"
+    "description": "A presentation of Lelit Distrikt, an independent narrative game in Unreal Engine powered by CPS, including the setting, current prototype and development direction.",
+    "url": "https://wojciechhupert.github.io/LelitDistrikt_Website/pitch.html"
   }
   </script>
 
@@ -94,6 +94,8 @@
     #s11 .close-item{font-size:.85rem;color:var(--stone)}
     #s11 .close-item strong{color:var(--terracotta);font-weight:400}
   </style>
+  <link rel="canonical" href="https://wojciechhupert.github.io/LelitDistrikt_Website/pitch.html">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/Lelit-Distrikt-Icon.svg">
 </head>
 <body>
 
@@ -102,154 +104,79 @@
 
   <!-- 1: COVER -->
   <div class="slide active" id="s1">
-    <p class="eyebrow">A new kind of game</p>
-    <h1 class="slide-title">Lelit<br><em>Distrikt</em></h1>
-    <div class="divider-line"></div>
-    <p class="tagline">An Mediterranean town inside a dome. A world that keeps running. A guide who remembers. A story told across real time.</p>
+    <p class="eyebrow">A free-form narrative game</p>
+    <h1 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Lelit<br><em>Distrikt</em></h1>
+    <div class="divider-line"></div><p class="tagline">A Mediterranean town beneath a dome. A society with its own lives, memories and perspectives. You know the truth. What will you do with it?</p>
   </div>
 
   <!-- 2: THE WORLD -->
   <div class="slide" id="s2">
-    <p class="eyebrow">The Setting</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">A post-apocalyptic<br><em>social experiment</em></h2>
-    <div class="dome-visual">
-      <div class="ring"></div><div class="ring"></div><div class="ring"></div>
-      <div class="dot"></div>
-    </div>
-    <p class="slide-body">The dome was built after an event that changed everything. What was lost was not technology. It was a particular way of being human together. The Enclosure preserves it. The residents believe it is real life. The player and Auggie know it isn&#x27;t.</p>
+    <p class="eyebrow">The setting</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">A preserved<br><em>society</em></h2>
+    <div class="dome-visual"><div class="ring"></div><div class="ring"></div><div class="ring"></div><div class="dot"></div></div><p class="slide-body">The world outside has collapsed. Inside, people go about an ordinary day. The player arrives with knowledge that changes the meaning of familiar conversations.</p>
   </div>
 
   <!-- 3: THE PROBLEM -->
   <div class="slide" id="s3">
-    <p class="eyebrow">The Gap in the Market</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">Every AI game<br><em>has the same problem</em></h2>
-    <div class="comparison">
-      <div class="col">
-        <p class="col-label bad">Current AI Games</p>
-        <p class="col-item">Cloud-dependent</p>
-        <p class="col-item">Subscription fees</p>
-        <p class="col-item">Data leaves the game</p>
-        <p class="col-item">Generic characters</p>
-        <p class="col-item">Memory resets each session</p>
-        <p class="col-item">World pauses when you leave</p>
-      </div>
-      <div class="col">
-        <p class="col-label good">Lelit Distrikt</p>
-        <p class="col-item">Fully local: offline capable</p>
-        <p class="col-item">One-time purchase</p>
-        <p class="col-item">Nothing leaves your machine</p>
-        <p class="col-item">Auggie: a literary character</p>
-        <p class="col-item">Persistent memory, always</p>
-        <p class="col-item">World runs while you&#x27;re away</p>
-      </div>
-    </div>
+    <p class="eyebrow">The design challenge</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Conversations as part<br><em>of a living world</em></h2>
+    <div class="comparison"><div class="col"><p class="col-label bad">Isolated dialogue</p><p class="col-item">An encounter ends when the dialogue closes</p><p class="col-item">Characters may lack distinct knowledge</p><p class="col-item">Actions and invented facts can be confused</p></div><div class="col"><p class="col-label good">The Lelit approach</p><p class="col-item">Persistent resident context</p><p class="col-item">Actor-specific knowledge and relationships</p><p class="col-item">Validated events and traceable history</p></div></div>
   </div>
 
   <!-- 4: AUGGIE -->
   <div class="slide" id="s4">
-    <p class="eyebrow">The Character</p>
-    <h2 class="slide-title" style="font-size:clamp(2.5rem,6vw,5rem)"><em>Auggie</em></h2>
-    <blockquote>&#x201C;You&#x27;ll never get it if you don&#x27;t slow down. They&#x27;re all the same corner, but each one is different from every other one. That&#x27;s the whole story right there.&#x201D;</blockquote>
-    <div class="traits">
-      <div class="trait-line"><span>&#9670;</span><span><strong>Sardonic and warm in equal measure.</strong> Working-class intellectual. Quotes Nietzsche and Whitman mid-sentence.</span></div>
-      <div class="trait-line"><span>&#9670;</span><span><strong>Photographs the same corner every morning.</strong> Thousands of images. He doesn&#x27;t know why he keeps doing it.</span></div>
-      <div class="trait-line"><span>&#9670;</span><span><strong>Knows the dome is a simulation. Helped design what the people inside now call home.</strong> Lives inside something he helped design, among people who don&#x27;t know it&#x27;s artificial.</span></div>
-      <div class="trait-line"><span>&#9670;</span><span><strong>Has a secret.</strong> He is not neutral. He has not been for a long time. The player will have to decide whether to trust him.</span></div>
-    </div>
+    <p class="eyebrow">The character</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)"><em>Auggie Langston</em></h2>
+    <p class="slide-body">Auggie runs the café at the centre of everyday life. Funny, stubborn and attentive to others, he is a familiar face in a town where the player is still an outsider. He has his own relationships, duties and concerns.</p><div class="divider-line"></div><p class="slide-body">A character, not a feature. The district is shaped by the people who live there.</p>
   </div>
 
   <!-- 5: THE STORY -->
   <div class="slide" id="s5">
-    <p class="eyebrow">The Story</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">Six intersecting threads.<br><em>No missions. No markers.</em></h2>
-    <div class="threads">
-      <div class="thread"><h4>The One Who Suspects</h4><p>A resident is moving toward the truth. The player decides whether to let it unfold.</p></div>
-      <div class="thread"><h4>The Love Story</h4><p>A history that predates the player. Learned in fragments. The right outcome is never stated.</p></div>
-      <div class="thread"><h4>Management&#x27;s Agenda</h4><p>A directive that seems reasonable. Over time, it isn&#x27;t.</p></div>
-      <div class="thread"><h4>The Memory That Doesn&#x27;t Fit</h4><p>Two versions of the same past. The contradiction is never resolved.</p></div>
-      <div class="thread"><h4>The Ritual</h4><p>The district marks something every year. The residents don&#x27;t know what. The player finds out.</p></div>
-      <div class="thread"><h4>Auggie&#x27;s Secret</h4><p>He has made decisions without consulting anyone. Trust is the mechanic.</p></div>
-    </div>
+    <p class="eyebrow">The residents</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Many perspectives.<br><em>One shared history.</em></h2>
+    <div class="threads"><div class="thread"><h4>Chris Bowman</h4><p>Community broadcaster and technician.</p></div><div class="thread"><h4>Lyra Bushmann</h4><p>The shopkeeper who makes everyday errands social.</p></div><div class="thread"><h4>Mark Dunning</h4><p>A practical neighbour who turns up to help.</p></div><div class="thread"><h4>Lynda Polak</h4><p>An artist drawn to the district’s colour and atmosphere.</p></div><div class="thread"><h4>Eliot Caine</h4><p>The librarian and local historian.</p></div><div class="thread"><h4>Olivia Langston</h4><p>A child growing up among these people.</p></div></div>
   </div>
 
   <!-- 6: TECHNOLOGY -->
   <div class="slide" id="s6">
     <p class="eyebrow">Technology</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">All AI runs<br><em>on your machine</em></h2>
-    <div class="flow">
-      <div class="flow-step">Player speaks<br><span style="color:var(--terracotta);font-size:.7rem">voice or text</span></div>
-      <span class="flow-arrow">&#x2192;</span>
-      <div class="flow-step">Whisper STT<br><span style="color:var(--terracotta);font-size:.7rem">local</span></div>
-      <span class="flow-arrow">&#x2192;</span>
-      <div class="flow-step">LLM + Memory<br><span style="color:var(--terracotta);font-size:.7rem">local &middot; Ollama</span></div>
-      <span class="flow-arrow">&#x2192;</span>
-      <div class="flow-step">Kokoro TTS<br><span style="color:var(--terracotta);font-size:.7rem">local</span></div>
-      <span class="flow-arrow">&#x2192;</span>
-      <div class="flow-step">Auggie speaks<br><span style="color:var(--terracotta);font-size:.7rem">lip sync</span></div>
-    </div>
-    <p class="slide-body">No API calls. No data leaving the device. NPC memory persists across every session. Characters share a world state: what one knows, others may learn. Works on Windows and Mac.</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Unreal Engine<br><em>powered by CPS.</em></h2>
+    <div class="flow"><div class="flow-step">Encounter</div><span class="flow-arrow">→</span><div class="flow-step">Actor knowledge</div><span class="flow-arrow">→</span><div class="flow-step">Validated action</div><span class="flow-arrow">→</span><div class="flow-step">Recorded outcome</div></div><p class="slide-body">The standalone Context Propagation System supports social memory, decisions and persistent state. An existing Unreal Engine bridge connects the visual world and the simulation. CPS supports local or hosted language providers.</p>
   </div>
 
   <!-- 7: MARKET -->
   <div class="slide" id="s7">
-    <p class="eyebrow">Market Opportunity</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">Three growing<br><em>markets in one product</em></h2>
-    <div class="market-grid">
-      <div class="market-cell"><p class="market-number">$5.8B</p><p class="market-label">Narrative Games</p><p class="market-growth">&#x2192; $13.2B by 2033</p></div>
-      <div class="market-cell"><p class="market-number">$9.9B</p><p class="market-label">Indie Games</p><p class="market-growth">&#x2192; $28.6B by 2033</p></div>
-      <div class="market-cell"><p class="market-number">$5.85B</p><p class="market-label">AI in Games</p><p class="market-growth">&#x2192; $37.9B by 2034 &middot; 20% CAGR</p></div>
-    </div>
-    <p class="slide-body" style="font-size:.85rem"><em>Disco Elysium</em> grossed ~$205M on a ~$3M budget. <em>AI People</em> (GoodAI, 2025) validates local LLM games at commercial scale. For fans of <em>Northern Exposure</em>, <em>Severance</em>, <em>Smoke</em>.</p>
+    <p class="eyebrow">Opportunity</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Audiences to<br><em>explore</em></h2>
+    <div class="market-grid"><div class="market-cell"><p class="market-number">01</p><p class="market-label">Narrative games</p><p class="market-growth">Players who value character and world</p></div><div class="market-cell"><p class="market-number">02</p><p class="market-label">Game studios</p><p class="market-growth">Persistent agent and narrative technology</p></div><div class="market-cell"><p class="market-number">03</p><p class="market-label">Interactive experiences</p><p class="market-growth">Cultural and creative collaborations</p></div></div><p class="slide-body">These are target audiences, not confirmed customers or market forecasts.</p>
   </div>
 
   <!-- 8: THREE PHASES -->
   <div class="slide" id="s8">
-    <p class="eyebrow">Business Model</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">Three phases.<br><em>De-risked by design.</em></h2>
-    <div class="phases">
-      <div class="phase"><div class="phase-num">01</div><p class="phase-timeline">Months 0&#x2013;12</p><h4>Tech Demo</h4><p>Free demo. Auggie working in a contained space. Press coverage. Social traction. B2B enquiries. No cost beyond development time.</p></div>
-      <div class="phase"><div class="phase-num">02</div><p class="phase-timeline">Months 12&#x2013;24</p><h4>Custom Software</h4><p>Deploy Auggie-quality AI characters for corporate events, museums, brand experiences. $5K&#x2013;$50K per project. B2B revenue funds Phase 3.</p></div>
-      <div class="phase"><div class="phase-num">03</div><p class="phase-timeline">Months 24&#x2013;36</p><h4>Downloadable Game</h4><p>Full Lelit Distrikt on Steam, GOG, direct. $19.99 one-time. No subscription. No cloud. Audience already built.</p></div>
-    </div>
+    <p class="eyebrow">Development priorities</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">A focused path<br><em>towards a playable slice.</em></h2>
+    <div class="phases"><div class="phase"><div class="phase-num">01</div><p class="phase-timeline">Foundation</p><h4>Stabilise CPS</h4><p>Improve continuity, efficiency, scale and inspectability.</p></div><div class="phase"><div class="phase-num">02</div><p class="phase-timeline">Integration</p><h4>Refine interaction</h4><p>Develop the district and strengthen the existing Unreal Engine bridge.</p></div><div class="phase"><div class="phase-num">03</div><p class="phase-timeline">Demonstration</p><h4>Playable experience</h4><p>Document a coherent encounter and meaningful consequences in the simulation.</p></div></div>
   </div>
 
   <!-- 9: DIFFERENTIATORS -->
   <div class="slide" id="s9">
-    <p class="eyebrow">Why This Wins</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">The advantages<br><em>compound over time</em></h2>
-    <div class="diffs">
-      <div class="diff-row"><span class="diff-mark">&#9670;</span><p class="diff-text"><strong>No ongoing AI cost.</strong> Local LLM means zero per-conversation API fee. Margins don&#x27;t erode at scale.</p></div>
-      <div class="diff-row"><span class="diff-mark">&#9670;</span><p class="diff-text"><strong>Privacy as a product feature.</strong> &#x201C;Your conversations never leave your machine&#x201D;: legal simplicity, genuine ethics, strong marketing.</p></div>
-      <div class="diff-row"><span class="diff-mark">&#9670;</span><p class="diff-text"><strong>The Telegram mechanic generates press.</strong> Players sharing Auggie&#x27;s messages is organic marketing by design.</p></div>
-      <div class="diff-row"><span class="diff-mark">&#9670;</span><p class="diff-text"><strong>Story quality at the level of literary fiction.</strong> Six authored characters, six intersecting threads, tonal depth of <em>Northern Exposure</em> and <em>Severance</em>.</p></div>
-      <div class="diff-row"><span class="diff-mark">&#9670;</span><p class="diff-text"><strong>Auggie is a character, not a feature.</strong> Memorable characters create word-of-mouth. Technology alone does not.</p></div>
-    </div>
+    <p class="eyebrow">Differentiation</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">The system makes<br><em>behaviour inspectable.</em></h2>
+    <div class="diffs"><div class="diff-row"><span class="diff-mark">◆</span><p class="diff-text"><strong>Separate perspectives.</strong> What one resident knows need not be shared by others.</p></div><div class="diff-row"><span class="diff-mark">◆</span><p class="diff-text"><strong>Deterministic authority.</strong> Model output is not automatically a world fact.</p></div><div class="diff-row"><span class="diff-mark">◆</span><p class="diff-text"><strong>CPS Studio.</strong> Inspect plans, conversations and recorded events.</p></div><div class="diff-row"><span class="diff-mark">◆</span><p class="diff-text"><strong>Configurable infrastructure.</strong> Local and hosted model configurations are possible.</p></div><div class="diff-row"><span class="diff-mark">◆</span><p class="diff-text"><strong>Authored world.</strong> Lelit gives the technology a place, characters and narrative intent.</p></div></div>
   </div>
 
   <!-- 10: TELEGRAM -->
   <div class="slide" id="s10">
-    <p class="eyebrow">The World Follows You</p>
-    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,3.5rem)">The district doesn&#x27;t<br><em>stop at the screen</em></h2>
-    <div class="messages">
-      <div class="msg"><p class="msg-from">Auggie: 11:42 PM</p><p class="msg-text">You remember Rosa from the market? She gave away everything she had this morning. Didn&#x27;t say why. Thought you&#x27;d want to know.</p></div>
-      <div class="msg"><p class="msg-from">The Organisation / Memorandum Ref. 14-C</p><p class="msg-text">Your presence in Sector 3 has generated anomalous narrative density. Continue as directed.</p></div>
-      <div class="msg"><p class="msg-from">Auggie: 12:07 AM</p><p class="msg-text">Don&#x27;t read too much into their memos. They use language the way a drunk uses a lamppost: for support, not illumination.</p></div>
-    </div>
-    <p class="slide-body" style="font-size:.8rem">Auggie messages via Telegram. Management communicates via text. The boundary between game and day is deliberately thin.</p>
+    <p class="eyebrow">Experience direction</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">A district that<br><em>has a life of its own.</em></h2>
+    <p class="slide-body">During a running simulation, residents pursue their own routines. The long-term ambition is a world in which the player can observe, converse and make choices that have meaning beyond a single encounter.</p><div class="divider-line"></div><p class="slide-body">Current status: independent narrative game prototype in development.</p>
   </div>
 
   <!-- 11: CLOSE -->
   <div class="slide" id="s11">
-    <p class="eyebrow">The Ask</p>
-    <h2 class="slide-title">Let&#x27;s build<br><em>something rare.</em></h2>
-    <div class="divider-line"></div>
-    <div class="close-items">
-      <p class="close-item"><strong>Phase 1 &#x2192;</strong> Tech demo. Free. Get attention.</p>
-      <p class="close-item"><strong>Phase 2 &#x2192;</strong> Custom deployments. Get paid.</p>
-      <p class="close-item"><strong>Phase 3 &#x2192;</strong> Ship the game. Build the world.</p>
-    </div>
-    <div class="divider-line"></div>
-    <p class="slide-body" style="font-size:.85rem">A factory of stories. A factory of ideas.<br>Lelit Distrikt.</p>
+    <p class="eyebrow">Partnerships</p>
+    <h2 class="slide-title" style="font-size:clamp(2rem,5vw,4rem)">Let’s build<br><em>something rare.</em></h2>
+    <div class="divider-line"></div><div class="close-items"><p class="close-item"><strong>Game funding</strong> · Support the development of Lelit Distrikt.</p><p class="close-item"><strong>Studio collaboration</strong> · Explore a joint evaluation of CPS and the Unreal bridge.</p><p class="close-item"><strong>Creative partnerships</strong> · Explore interactive experiences and demonstrations.</p></div><div class="divider-line"></div><p class="slide-body"><a href="mailto:whupert@gmail.com" style="color:inherit">Wojciech Hupert</a> · <a href="https://shapeseeds.com/en/portfolio/lelit-distrikt/" style="color:inherit">Shape Seeds</a> · <a href="index.html" style="color:inherit">Game website</a></p>
   </div>
 
 </div>

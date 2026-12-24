@@ -3,39 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lelit Distrikt - Technology | Unreal Engine 5 & AI Integration</title>
-  <meta name="description" content="The technical architecture of Lelit Distrikt. Powered by Unreal Engine 5 and integrated with ChatGPT API for emergent, dynamic character interactions." />
-  <meta name="keywords" content="Lelit Distrikt tech, Unreal Engine 5, AI in games, ChatGPT API integration, social simulation technology" />
+  <title>Lelit Distrikt | Unreal Engine and CPS</title>
+  <meta name="description" content="Discover the standalone Context Propagation System (CPS), its existing Unreal Engine connection, and CPS Studio for inspecting character behaviour and simulation history." />
+  <meta name="keywords" content="CPS, Context Propagation System, Unreal Engine 5, MetaHuman, AI character simulation, narrative engine" />
   <meta name="author" content="Wojciech Hupert" />
   <meta name="robots" content="index, follow" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.lelitdistrikt.com/tech.html" />
-  <meta property="og:title" content="Lelit Distrikt - Technology" />
-  <meta property="og:description" content="Bridging high-fidelity visuals with advanced AI for a new era of digital storytelling." />
-  <meta property="og:image" content="https://www.lelitdistrikt.com/assets/img/refined/intention.png" />
+  <meta property="og:url" content="https://wojciechhupert.github.io/LelitDistrikt_Website/tech.html" />
+  <meta property="og:title" content="Lelit Distrikt | Unreal Engine and CPS" />
+  <meta property="og:description" content="Discover the standalone Context Propagation System (CPS), its existing Unreal Engine connection, and CPS Studio for inspecting character behaviour and simulation history." />
+  <meta property="og:image" content="https://wojciechhupert.github.io/LelitDistrikt_Website/assets/img/refined/cps-studio-console.webp" />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:title" content="Lelit Distrikt - Technology" />
-  <meta property="twitter:description" content="Bridging high-fidelity visuals with advanced AI for a new era of digital storytelling." />
-  <meta property="twitter:image" content="https://www.lelitdistrikt.com/assets/img/refined/intention.png" />
+  <meta property="twitter:title" content="Lelit Distrikt | Unreal Engine and CPS" />
+  <meta property="twitter:description" content="Discover the standalone Context Propagation System (CPS), its existing Unreal Engine connection, and CPS Studio for inspecting character behaviour and simulation history." />
+  <meta property="twitter:image" content="https://wojciechhupert.github.io/LelitDistrikt_Website/assets/img/refined/cps-studio-console.webp" />
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Lelit Distrikt - Technology",
-    "description": "Technical details of the Lelit Distrikt simulation engine and AI integration.",
-    "url": "https://www.lelitdistrikt.com/tech.html"
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Lelit Distrikt | Unreal Engine and CPS",
+  "description": "Discover the standalone Context Propagation System (CPS), its existing Unreal Engine connection, and CPS Studio for inspecting character behaviour and simulation history.",
+  "url": "https://wojciechhupert.github.io/LelitDistrikt_Website/tech.html"
+}
   </script>
 
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="tech-page.css">
   <link rel="stylesheet" href="consent.css">
   <script src="consent.js" defer></script>
+  <link rel="canonical" href="https://wojciechhupert.github.io/LelitDistrikt_Website/tech.html">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/Lelit-Distrikt-Icon.svg">
 </head>
 <body>
   <div class="custom-cursor"></div>
@@ -64,421 +66,120 @@
   <div class="divider"></div>
 
 
-  <!-- ══ MOIRAI ARCHITECTURE ════════════════════════════════════════════════ -->
   <section class="moirai-tech-section">
     <div class="features-inner">
       <p class="section-label reveal">Core System</p>
-      <h2 class="reveal">Moirai: The Continuity <em>Orchestration System.</em></h2>
-      <p class="reveal" style="margin-bottom: 2.5rem;">Built on <strong>Unreal Engine 5.7</strong> with a native C++ runtime, Moirai is the canonical state authority for time, memory, and world continuity. It enforces a strict separation between <strong>System Truth</strong> (the immutable record of every interaction) and <strong>Character Perception</strong> (the subjective, emotionally biased recall each NPC experiences). Every conversation is processed through a pipeline that extracts facts, identifies emotional weight, and propagates knowledge through a social graph.</p>
-
-      <!-- Architecture Diagram -->
-      <div class="arch-diagram reveal">
+      <h2 class="reveal">CPS: the engine <em>of continuity.</em></h2>
+      <p class="reveal" style="margin-bottom:2.5rem">Lelit Distrikt brings together an authored world, Unreal Engine and the independent <strong>Context Propagation System (CPS)</strong>. CPS supports persistent context, actor-specific knowledge and behaviour. Language models can interpret events and inform decisions; deterministic mechanisms govern what changes the simulation accepts.</p>
+      <div class="arch-diagram reveal" aria-label="Conceptual simulation flow">
         <div class="arch-flow">
-          <!-- Row: Main pipeline -->
-          <div class="arch-node input-node">
-            <div class="arch-node-header">SYSTEM.IN [01]</div>
-            <div class="arch-node-title">Player I/O</div>
-            <div class="arch-node-detail">
-              <p>Interaction capture via custom C++ frameworks. Handles asynchronous input sanitization and logic routing.</p>
-              <div class="node-sub-info">STATUS: BUFFERED // TYPE: RAW_TEXT</div>
-            </div>
-          </div>
-          <div class="arch-arrow">
-            <svg viewBox="0 0 60 20">
-              <path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4" />
-              <polygon points="45,7 55,10 45,13" fill="currentColor" opacity="0.6" />
-            </svg>
-          </div>
-          <div class="arch-node logic-node">
-            <div class="arch-node-header">LOGIC.INF [02]</div>
-            <div class="arch-node-title">Local Brain</div>
-            <div class="arch-node-detail">
-              <p>Private inference using optimized local language models. High-fidelity reasoning with zero-latency context injection via the Moirai bridge.</p>
-              <div class="node-sub-info">ARCH: LOCAL // MODE: PRIVATE_INF</div>
-            </div>
-            <div class="node-glow"></div>
-          </div>
-          <div class="arch-arrow">
-            <svg viewBox="0 0 60 20">
-              <path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4" />
-              <polygon points="45,7 55,10 45,13" fill="currentColor" opacity="0.6" />
-            </svg>
-          </div>
-          <div class="arch-node core-node">
-            <div class="arch-node-header">MOIRAI.CORE [03]</div>
-            <div class="arch-node-title">Continuity</div>
-            <div class="arch-node-detail">
-              <p>Fact extraction, action intent scheduling, and world state synthesis. Manages the Social Graph and Propagation buffers.</p>
-              <div class="node-sub-info">LANG: C++ // ENGINE: UE 5.7</div>
-            </div>
-            <div class="node-glow core-glow"></div>
-          </div>
-          <div class="arch-arrow">
-            <svg viewBox="0 0 60 20">
-              <path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4" />
-              <polygon points="45,7 55,10 45,13" fill="currentColor" opacity="0.6" />
-            </svg>
-          </div>
-          <div class="arch-node output-node">
-            <div class="arch-node-header">SYSTEM.OUT [04]</div>
-            <div class="arch-node-title">NPC Recall</div>
-            <div class="arch-node-detail">
-              <p>Emotional bias injection and temporal decay filters. Dynamic response synthesis based on active relationship tensors.</p>
-              <div class="node-sub-info">FILTER: BIAS_TENSOR // TARGET: UI_WIDGET</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Row: Data stores -->
-        <div class="arch-stores">
-          <div class="arch-store">
-            <div class="store-icon">DB</div>
-            <div class="store-info">
-              <span class="store-name">System Truth</span>
-              <span class="store-detail">Secure local storage for transcripts and structured memory records</span>
-            </div>
-          </div>
-          <div class="arch-store">
-            <div class="store-icon">SG</div>
-            <div class="store-info">
-              <span class="store-name">Social Graph</span>
-              <span class="store-detail">Propagation events // Relationship proximity weighting</span>
-            </div>
-          </div>
-          <div class="arch-store">
-            <div class="store-icon">RF</div>
-            <div class="store-info">
-              <span class="store-name">Recall Filter</span>
-              <span class="store-detail">Human-like degradation // Emotional bias injection</span>
-            </div>
-          </div>
+          <div class="arch-node input-node"><div class="arch-node-header">01 / ENCOUNTER</div><div class="arch-node-title">The world</div><div class="arch-node-detail"><p>A resident encounters a person or event in context.</p><div class="node-sub-info">UNREAL · AUTHORED WORLD</div></div></div>
+          <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
+          <div class="arch-node logic-node"><div class="arch-node-header">02 / KNOWLEDGE</div><div class="arch-node-title">Actor context</div><div class="arch-node-detail"><p>Observed or attributed information shapes what this resident knows.</p><div class="node-sub-info">CPS · INDIVIDUAL PERSPECTIVE</div></div></div>
+          <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
+          <div class="arch-node core-node"><div class="arch-node-header">03 / CHOICE</div><div class="arch-node-title">Validated action</div><div class="arch-node-detail"><p>Rules constrain available actions and validate proposed changes.</p><div class="node-sub-info">CPS · SIMULATION AUTHORITY</div></div></div>
+          <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
+          <div class="arch-node output-node"><div class="arch-node-header">04 / CONSEQUENCE</div><div class="arch-node-title">Recorded outcome</div><div class="arch-node-detail"><p>Accepted events can influence future experiences and decisions.</p><div class="node-sub-info">CPS · INSPECTABLE HISTORY</div></div></div>
         </div>
       </div>
-
-      <!-- Deep-dive cards -->
-      <div class="tech-deep-grid" style="margin-top: 5rem;">
-        <div class="deep-card reveal">
-          <h3>Dual-Layer Memory Model</h3>
-          <p>Moirai enforces a split-brain architecture. The <strong>Transcripts</strong> record maintains an append-only, high-fidelity log of every interaction. The <strong>Memory Records</strong> store structured facts extracted by the system. When an NPC recalls information, it passes through a <strong>Recall Filter</strong> that introduces temporal decay, emotional weighting, and relationship-based bias, simulating how real people misremember conversations.</p>
-          <div class="deep-tags"><span>C++</span><span>SQLite</span><span>Append-Only</span></div>
-        </div>
-        <div class="deep-card reveal">
-          <h3>Relationship Tensors</h3>
-          <p>Trust, intimacy, and shared history are not binary flags. Lelit Distrikt models relationships as dynamic tensors that influence every response. What you say to one character ripples through the <strong>Social Graph</strong>, propagated by gossiping NPCs during off-screen synthesis cycles. The world remembers how you treat its residents, and they speak to each other when you aren't around.</p>
-          <div class="deep-tags"><span>Social Graph</span><span>Knowledge Propagation</span></div>
-        </div>
-        <div class="deep-card reveal">
-          <h3>Episodic State Orchestration</h3>
-          <p>The simulation operates in discrete chapters, with Moirai managing the transition between story states. It coordinates character arrivals, set-piece triggers, and long-term narrative consequences. Every chapter is a layer in the district's history, preserved and accessible through the orchestration core.</p>
-          <div class="deep-tags"><span>Event Scheduling</span><span>Native UE5 Logic</span></div>
-        </div>
+      <div class="tech-deep-grid" style="margin-top:3rem">
+        <div class="deep-card reveal"><h3>Individual knowledge</h3><p>Residents can have experiences and attributed information their neighbours do not. A claim is not automatically a world fact.</p><div class="deep-tags"><span>Memory</span><span>Provenance</span></div></div>
+        <div class="deep-card reveal"><h3>Intentions and outcomes</h3><p>Routines, commitments and local choices are distinguished from what actually happens.</p><div class="deep-tags"><span>Autonomy</span><span>Validation</span></div></div>
+        <div class="deep-card reveal"><h3>Context and consequence</h3><p>Events can inform later behaviour. The system keeps a trace of what occurred and provides a way to inspect the context behind an interaction.</p><div class="deep-tags"><span>Continuity</span><span>Evidence</span></div></div>
       </div>
     </div>
   </section>
-
   <div class="divider"></div>
-
-  <!-- ══ TECH STACK ════════════════════════════════════════════════════════ -->
+  <section class="enclosure">
+    <div class="reveal"><h2>Unreal Engine: <em>the embodied world</em></h2><p>Unreal Engine 5 provides the visual and physical setting, with MetaHuman characters, C++ and Blueprints for interaction. The existing CPS bridge connects simulation state with Unreal presentation. We are refining that connection to support richer player and environmental interaction, with observable consequences.</p><p>Lelit is where the player experiences the society; CPS is the standalone system that supports its behaviour.</p></div>
+    <div class="enclosure-img circle"><img src="assets/img/refined/day.webp" alt="Lelit Distrikt in Unreal Engine" width="1280" height="760" loading="lazy" decoding="async" class="reveal"></div>
+  </section>
+  <div class="divider"></div>
+  <section class="enclosure">
+    <div class="reveal"><img src="assets/img/refined/cps-studio-console.webp" alt="CPS Studio simulation console showing resident choices and timeline" width="1560" height="1238" style="width:100%;height:auto;border-radius:4px" loading="lazy" decoding="async"></div>
+    <div class="reveal"><h2>CPS Studio: <em>behind the scenes</em></h2><p>The browser-based workspace exposes the map, conversations, residents’ perspectives, plans and events. It allows a creator to follow what occurred and investigate the context behind an interaction.</p><p><a href="https://shapeseeds.com/en/portfolio/moirai-studio/" style="color:inherit;text-decoration:underline">Explore CPS Studio</a> · <a href="https://contextpropagationsystem.com/" style="color:inherit;text-decoration:underline">CPS technical resources</a>.</p></div>
+  </section>
+  <div class="divider"></div>
   <section class="tech-stack-section">
-    <p class="reveal section-label">Architecture</p>
-    <h2 class="reveal">The <em>Tech Stack</em></h2>
-    <p class="reveal" style="margin-bottom: 4rem;">Every layer of the simulation is built on production-grade infrastructure designed for high-end PC hardware. Zero cloud dependencies. Zero subscriptions. The entire AI stack runs on your machine.</p>
-
-    <!-- Animated Stats -->
-    <section class="tech-stats-hero" style="padding: 0 0 5rem 0;">
-      <div class="stats-row reveal">
-        <div class="stat-block">
-          <div class="stat-number" data-target="100">0</div>
-          <div class="stat-unit">%</div>
-          <div class="stat-label">Local Inference</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-number" data-target="0">0</div>
-          <div class="stat-unit">bytes</div>
-          <div class="stat-label">Sent to Cloud</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-number" data-target="100">0</div>
-          <div class="stat-unit">NPCs</div>
-          <div class="stat-label">Interactive Memory</div>
-        </div>
-        <div class="stat-block">
-          <div class="stat-number" data-target="24">0</div>
-          <div class="stat-unit">/7</div>
-          <div class="stat-label">Simulation Runtime</div>
-        </div>
-      </div>
-    </section>
-
+    <h2 class="reveal">The <em>tech stack</em></h2>
+    <p class="reveal" style="margin-bottom:3rem">The simulation runs independently of the rendered world. CPS supports local and hosted language providers; privacy, hardware needs and operating costs depend on the selected configuration.</p>
     <div class="stack-grid reveal">
-      <div class="stack-item">
-        <div class="stack-badge">UE</div>
-        <div class="stack-content">
-          <h4>Unreal Engine 5.7</h4>
-          <p>C++ core runtime. Custom gameplay frameworks and conversation subsystems. All AI logic runs in native code for maximum performance.</p>
-        </div>
-      </div>
-      <div class="stack-item">
-        <div class="stack-badge">NL</div>
-        <div class="stack-content">
-          <h4>Nanite &amp; Lumen</h4>
-          <p>Virtualized geometry with film-quality micro-polygon rendering. Hardware ray-traced global illumination for photorealistic Mediterranean lighting at every hour.</p>
-        </div>
-      </div>
-      <div class="stack-item">
-        <div class="stack-badge">AI</div>
-        <div class="stack-content">
-          <h4>Private Local Inference</h4>
-          <p>On-device private inference engine. Fully local reasoning with zero network dependency. Optimized for hardware acceleration with fallback support.</p>
-        </div>
-      </div>
-      <div class="stack-item">
-        <div class="stack-badge">DB</div>
-        <div class="stack-content">
-          <h4>Secure Persistence</h4>
-          <p>Thread-safe, encrypted local storage for all persistent world state. Manages transcripts, memory records, and propagation events without cloud access.</p>
-        </div>
-      </div>
-      <div class="stack-item">
-        <div class="stack-badge">TTS</div>
-        <div class="stack-content">
-          <h4>Local Voice Synthesis</h4>
-          <p>On-device text-to-speech with per-character voice profiles. No cloud API calls. Speech recognition runs locally for full voice interaction support.</p>
-        </div>
-      </div>
-      <div class="stack-item">
-        <div class="stack-badge">RT</div>
-        <div class="stack-content">
-          <h4>Runtime Components</h4>
-          <p>Native components manage request flow and interface state. Per-NPC personality and memory context are handled through specialized identity subsystems.</p>
-        </div>
-      </div>
+      <div class="stack-item"><div class="stack-badge">UE</div><div class="stack-content"><h4>Unreal Engine 5</h4><p>World building, presentation, character embodiment and interaction.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">MH</div><div class="stack-content"><h4>MetaHuman</h4><p>Human character representation in the district.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">C++</div><div class="stack-content"><h4>C++ &amp; Blueprints</h4><p>Gameplay and presentation components, connected to the simulation.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">CPS</div><div class="stack-content"><h4>Context Propagation System</h4><p>Persistent social state, knowledge, decisions and recorded events.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">LLM</div><div class="stack-content"><h4>Configurable model providers</h4><p>Local or hosted language models assist expression and interpretation.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">ST</div><div class="stack-content"><h4>CPS Studio</h4><p>Browser-based simulation operation, event inspection and review.</p></div></div>
     </div>
   </section>
-
   <div class="divider"></div>
-
-  <!-- ══ SPECS ═════════════════════════════════════════════════════════════ -->
-  <section class="tech-specs-section">
-    <p class="reveal section-label">Requirements</p>
-    <h2 class="reveal">Runs entirely <em>on your machine</em></h2>
-    <p class="reveal" style="margin-bottom: 4rem;">All AI (conversation, voice synthesis, speech recognition) runs locally. Nothing is sent to external servers. No subscription required. The district and everything said inside it belongs to you.</p>
-    <div class="specs-grid">
-      <div class="spec-group">
-        <h4>Minimum Requirements</h4>
-        <div class="spec-row"><span class="spec-label">RAM</span><span class="spec-value">8 GB</span></div>
-        <div class="spec-row"><span class="spec-label">Storage</span><span class="spec-value">20 GB</span></div>
-        <div class="spec-row"><span class="spec-label">OS</span><span class="spec-value">Windows 10 / macOS 12</span></div>
-        <div class="spec-row"><span class="spec-label">GPU</span><span class="spec-value">CPU fallback supported</span></div>
-        <div class="spec-row"><span class="spec-label">Internet</span><span class="spec-value">Not required</span></div>
-      </div>
-      <div class="spec-group">
-        <h4>Recommended</h4>
-        <div class="spec-row"><span class="spec-label">RAM</span><span class="spec-value">16 GB</span></div>
-        <div class="spec-row"><span class="spec-label">Storage</span><span class="spec-value">20 GB SSD</span></div>
-        <div class="spec-row"><span class="spec-label">OS</span><span class="spec-value">Windows 11 / macOS 14</span></div>
-        <div class="spec-row"><span class="spec-label">GPU</span><span class="spec-value">6 GB VRAM (NVIDIA / Apple Silicon)</span></div>
-        <div class="spec-row"><span class="spec-label">CPU</span><span class="spec-value">M1 or later / 6-core PC</span></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- ══ ROADMAP ═══════════════════════════════════════════════════════════ -->
   <section class="roadmap-section">
     <p class="reveal section-label">Evolution</p>
-    <h2 class="reveal">Roadmap: The Path of <em>Time</em></h2>
-    <p class="reveal">Trace the journey from static foundations to a living, autonomous narrative simulation.</p>
-
+    <h2 class="reveal">Development <em>roadmap</em></h2>
+    <p class="reveal">From an architectural study to a working narrative game prototype. Development now focuses on a coherent playable experience, rather than a promised release date.</p>
     <div class="roadmap-timeline">
       <div class="timeline-line"></div>
       <div class="timeline-progress"></div>
-
       <div class="timeline-nodes">
-        <div class="timeline-node reveal">
+        <div class="timeline-node reveal completed">
           <div class="node-time"><span class="year">2023</span><span class="unit">Origins</span></div>
           <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Static World Foundations</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Blender environment focused on visual fidelity.</p>
-            <div class="node-details">
-              <ul>
-                <li>Smoke-inspired store conception</li>
-                <li>No interaction, purely visual fidelity focus</li>
-                <li>Initial asset modeling and look-dev</li>
-              </ul>
-            </div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>World foundations</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">A visual environment built in Blender, focused on atmosphere and detail.</p>
+            <div class="node-details"><ul><li>Early asset modelling and architectural studies.</li></ul></div>
           </div>
         </div>
-
-        <div class="timeline-node reveal">
-          <div class="node-time"><span class="year">2023-2024</span><span class="unit">Shift</span></div>
-          <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Real-Time Transition</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Migration to Unreal Engine for real-time rendering.</p>
-            <div class="node-details">
-              <ul>
-                <li>Focus on advanced lighting, animation, and immersion</li>
-                <li>Transitioning assets for real-time performance</li>
-                <li>Establishing engine workflows</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-node reveal">
-          <div class="node-time"><span class="year">2024</span><span class="unit">Exploration</span></div>
-          <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Exploration Phase</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Mastering tools and prototyping city concepts.</p>
-            <div class="node-details">
-              <ul>
-                <li>Multiple city concepts explored (vertical, underground)</li>
-                <li>Tool mastery across Unreal Engine 5</li>
-                <li>C++ integration and systems thinking implementation</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-node reveal">
-          <div class="node-time"><span class="year">2025</span><span class="unit">Identity</span></div>
-          <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>World Direction</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Establishing the definitive setting and aesthetic.</p>
-            <div class="node-details">
-              <ul>
-                <li>Mediterranean town setting selected</li>
-                <li>Cohesive environment identity established</li>
-                <li>Refined artistic direction for the district</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
         <div class="timeline-node reveal completed">
-          <div class="node-time"><span class="year">Early 2026</span><span class="unit">Done</span></div>
+          <div class="node-time"><span class="year">2023–2024</span><span class="unit">Foundation</span></div>
           <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>AI Core (Completed)</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Foundation of the autonomous interaction system.</p>
-            <div class="node-details">
-              <ul>
-                <li><strong>Local AI conversation:</strong> Powered by private local inference; stable text chat path with auto-discovery.</li>
-                <li><strong>Player-owned runtime:</strong> Specialized components manage request flow, interface state, and routing (C++).</li>
-                <li><strong>Identity-driven targets:</strong> Talkable NPCs and objects use specialized identity systems.</li>
-                <li><strong>Persistent memory:</strong> Secure local storage for all conversation data.</li>
-                <li><strong>Stable lifecycle:</strong> Seamless enter, converse, and return to game-only input.</li>
-                <li><strong>Technical baseline:</strong> UE 5.7; high-end PC target with Nanite/Lumen.</li>
-              </ul>
-            </div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>Real-time world</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">The project moved into Unreal Engine, opening the way for real-time exploration.</p>
+            <div class="node-details"><ul><li>Lighting, animation and interactive environment workflows.</li></ul></div>
           </div>
         </div>
-
         <div class="timeline-node reveal completed">
-          <div class="node-time"><span class="year">2026</span><span class="unit">Done</span></div>
+          <div class="node-time"><span class="year">2025</span><span class="unit">World direction</span></div>
           <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Phase I (Completed)</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Durable facts and memory records become meaningful.</p>
-            <div class="node-details">
-              <ul>
-                <li>Secure local storage for all system records.</li>
-                <li>Transcript storage and private fact extraction.</li>
-                <li>Canonical system records and dual-write.</li>
-                <li><strong>Action Records:</strong> Future conversational intents (follow-ups) extracted.</li>
-              </ul>
-            </div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>Lelit takes shape</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">A Mediterranean-inspired district became the setting for the narrative game.</p>
+            <div class="node-details"><ul><li>Architecture, character concepts and the enclosed-world premise.</li></ul></div>
           </div>
         </div>
-
+        <div class="timeline-node reveal completed">
+          <div class="node-time"><span class="year">2026</span><span class="unit">Working prototype</span></div>
+          <div class="node-dot"></div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>CPS and Unreal integration</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">The independent simulation, CPS Studio and an Unreal Engine bridge provide a working foundation.</p>
+            <div class="node-details"><ul><li>Actor-specific knowledge and recorded outcomes.</li><li>A connected visual world and simulation.</li></ul></div>
+          </div>
+        </div>
         <div class="timeline-node reveal active-node">
-          <div class="node-time"><span class="year">Next</span><span class="unit">Phase II (Now)</span></div>
+          <div class="node-time"><span class="year">Now</span><span class="unit">In development</span></div>
           <div class="node-dot pulse"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Multi-NPC Awareness &amp; Propagation</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Knowledge shared dynamically through social propagation.</p>
-            <div class="node-details">
-              <ul>
-                <li>Memory shareable between characters through Moirai's propagation events.</li>
-                <li>NPCs reference each other and reflect socially acquired knowledge.</li>
-                <li><strong>On-load continuity synthesis:</strong> Moirai reconstructs off-screen developments.</li>
-                <li>Hearsay delivery and propagation extraction logic.</li>
-              </ul>
-            </div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>Simulation and interaction</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">Refine CPS for clarity, stability, efficiency and scalability while continuing the district level.</p>
+            <div class="node-details"><ul><li>Improve the existing bridge between CPS and Unreal.</li><li>Strengthen player and environmental interactions and narrative continuity.</li></ul></div>
           </div>
         </div>
-
         <div class="timeline-node reveal future">
-          <div class="node-time"><span class="year">Next</span><span class="unit">Phase III</span></div>
+          <div class="node-time"><span class="year">Next</span><span class="unit">Milestone</span></div>
           <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>World Reaction Layer</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Moirai begins to shape the physical environment.</p>
-            <div class="node-details">
-              <ul>
-                <li>Events affect environment state and NPC schedules directly.</li>
-                <li>Interpretation of elapsed real-world time to drive world-level shifts.</li>
-                <li>Memory influences character availability and world behavior.</li>
-                <li>Full Action Lifecycle Enforcement.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="timeline-node reveal future">
-          <div class="node-time"><span class="year">Future</span><span class="unit">Horizon</span></div>
-          <div class="node-dot"></div>
-          <div class="node-content expandable">
-            <div class="node-header">
-              <h3>Narrative Simulation System</h3>
-              <div class="expand-icon"><span></span><span></span></div>
-            </div>
-            <p class="node-summary">Moirai as a fully autonomous story evolution engine.</p>
-            <div class="node-details">
-              <ul>
-                <li>Autonomous generation of living world dynamics.</li>
-                <li>Advanced memory review and migration tools.</li>
-                <li>Full scheduler-driven on-load synthesis.</li>
-                <li>Additional hero NPCs and interactive objects.</li>
-              </ul>
-            </div>
+          <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
+            <div class="node-header"><h3>A playable narrative slice</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
+            <p class="node-summary">Demonstrate the experience through a focused playable sequence with meaningful interactions and visible consequences.</p>
+            <div class="node-details"><ul><li>Show how characters react and knowledge changes over time.</li><li>Use the demonstration to guide the next stage of development.</li></ul></div>
           </div>
         </div>
       </div>
     </div>
+    <p class="reveal" style="margin-top:2rem">Independent game and working prototype in active development by Wojciech Hupert at <a href="https://shapeseeds.com/en/portfolio/lelit-distrikt/" style="color:inherit;text-decoration:underline">Shape Seeds</a>.</p>
   </section>
-
   <div class="divider"></div>
-
   <!-- ══ SECTION 6: ENTER THE DISTRICT ══════════════════════════════════ -->
   <section class="final-cta-container">
     <div class="final-cta-inner">
@@ -490,25 +191,25 @@
         <div class="cta-card reveal">
           <div class="cta-icon">✦</div>
           <h3>Private Demonstrations</h3>
-          <p>Experience the simulation firsthand through a curated, high-fidelity walkthrough. Ideal for individuals or small groups looking to explore the district's depth.</p>
+          <p>Request a closer look at the current prototype and the simulation that supports the district.</p>
         </div>
         
         <div class="cta-card reveal">
           <div class="cta-icon">✦</div>
-          <h3>Interactive Art Installations</h3>
-          <p>Lelit Distrikt is designed for controlled environments and art galleries. I provide the infrastructure for public display as an interactive installation.</p>
+          <h3>Interactive Installations</h3>
+          <p>Explore potential cultural installations and interactive experiences built around the district and its residents.</p>
         </div>
         
         <div class="cta-card reveal">
           <div class="cta-icon">✦</div>
-          <h3>Strategic Collaborations</h3>
-          <p>I am open to partnerships with institutions exploring the intersection of AI, sociology, and digital ethics. Let's push the experiment further.</p>
+          <h3>Game &amp; Creative Partnerships</h3>
+          <p>I welcome conversations with game studios, funders and creative partners interested in open-ended narrative and simulated societies.</p>
         </div>
       </div>
 
       <div style="margin-top: 6rem; display: flex; flex-direction: column; align-items: center; text-align: center;">
         <a class="hero-cta-button reveal" href="mailto:whupert@gmail.com" style="margin-bottom: 1.5rem;">Get in Touch</a>
-        <p class="reveal" style="font-size: 0.7rem; margin: 3rem auto 0; text-align: center; opacity: 0.4; color: var(--stone); letter-spacing: 0.1em; text-transform: uppercase; max-width: none;">Lelit Distrikt 2026 // A social experiment preserved</p>
+        <p class="reveal" style="font-size: 0.7rem; margin: 3rem auto 0; text-align: center; opacity: 0.4; color: var(--stone); letter-spacing: 0.1em; text-transform: uppercase; max-width: none;">Lelit Distrikt // Independent narrative game in development</p>
       </div>
     </div>
   </section>
@@ -516,7 +217,7 @@
   <div class="divider"></div>
 
   <footer>
-    <p style="opacity:.4;font-size:.7rem">Lelit Distrikt 2026 - Copyright: <a href="https://www.linkedin.com/in/wojciechhupert/" style="color: inherit; text-decoration: underline;">Wojciech Hupert</a> // <a href="https://www.shapeseeds.com" style="color: inherit; text-decoration: underline;">Shape Seeds</a> - All rights reserved</p>
+    <p style="opacity:.4;font-size:.7rem">Lelit Distrikt 2026 - Copyright: <a href="https://www.linkedin.com/in/wojciechhupert/" style="color: inherit; text-decoration: underline;">Wojciech Hupert</a> // <a href="https://shapeseeds.com" style="color: inherit; text-decoration: underline;">Shape Seeds</a> - All rights reserved</p>
     <div class="site-legal-links">
       <a href="privacy.html">Privacy &amp; Cookies</a>
       <button type="button" data-cookie-action="open-preferences">Cookie settings</button>
