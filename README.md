@@ -7,7 +7,7 @@ Live site: https://wojciechhupert.github.io/LelitDistrikt_Website/
 
 - index.html — game premise and overview
 - experience.html — player experience and design direction
-- story.html — current Lore6 central cast (six adults and Olivia)
+- story.html — legacy redirect to the character profiles on the merged Experience page
 - tech.html — Unreal Engine 5, CPS and CPS Studio
 - pitch.html — project presentation (not a funding forecast or release commitment)
 - privacy.html — website tracking and contact disclosure

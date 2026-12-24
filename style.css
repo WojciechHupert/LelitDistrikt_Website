@@ -1624,3 +1624,28 @@ body, a, button, .slide-btn, .dot, .wa-send, .hero-cta, .cta-button, .nav-logo {
   .encounter-pair { grid-template-columns:1fr; gap:1.8rem; }
   .encounter-intro { text-align:left; }
 }
+
+/* One compact experience page: world, play and individual portraits. */
+.experience-intro { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4rem; padding:4rem 2rem; }
+.experience-intro p { margin-bottom:0; }
+.experience-play { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; padding:4rem 2rem; }
+.experience-play img { width:100%; height:auto; border-radius:3px; display:block; }
+.experience-play a { color:inherit; text-decoration:underline; }
+.people-anchor { scroll-margin-top:100px; }
+.merged-auggie { display: flow-root; padding:4rem 2rem 2rem; }
+.merged-cast { padding:2rem 2rem 4rem; }
+.portraits-inline { grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.2rem; background:transparent; margin-top:2rem; }
+.portraits-inline .cast-card { min-width:0; }
+.portraits-inline .cast-portrait { border-radius:3px; }
+.portraits-inline .cast-card-body,.cast-text-only .cast-card-body { padding:1rem 0 1.2rem; }
+.portraits-inline .cast-card h3,.cast-text-only .cast-card h3 { font-size:clamp(1.35rem,2.4vw,1.9rem); }
+.portraits-inline .cast-card p,.cast-text-only .cast-card p { margin-top:.5rem; }
+.portraits-inline .cast-card .cast-role,.cast-text-only .cast-card .cast-role { font-size:.72rem; color:var(--gold); }
+.cast-text-only { grid-template-columns:repeat(2,minmax(0,1fr)); background:transparent; gap:2rem; margin-top:1rem; border-top:1px solid rgba(196,185,154,.16); padding-top:1rem; }
+@media(max-width:768px) {
+  .experience-intro,.experience-play { grid-template-columns:1fr; gap:1.8rem; padding:3rem 1.5rem; }
+  .merged-auggie { padding:3rem 1.5rem 1rem; }
+  .merged-cast { padding:2rem 1.5rem 3rem; }
+  .portraits-inline { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+  .cast-text-only { grid-template-columns:1fr; gap:.3rem; }
+}
