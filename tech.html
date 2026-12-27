@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lelit Distrikt | Unreal Engine and CPS</title>
-  <meta name="description" content="Discover how the Context Propagation System (CPS) lets characters make their own decisions, how it connects to Unreal Engine and how CPS Studio records what happens." />
+  <meta name="description" content="Discover how CPS connects individual character choices with evolving stories, how it connects to Unreal Engine and how CPS Studio records what actually happens." />
   <meta name="keywords" content="CPS, Context Propagation System, Unreal Engine 5, MetaHuman, AI character simulation, narrative engine" />
   <meta name="author" content="Wojciech Hupert" />
   <meta name="robots" content="index, follow" />
@@ -13,13 +13,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wojciechhupert.github.io/LelitDistrikt_Website/tech.html" />
   <meta property="og:title" content="Lelit Distrikt | Unreal Engine and CPS" />
-  <meta property="og:description" content="Discover how the Context Propagation System (CPS) lets characters make their own decisions, how it connects to Unreal Engine and how CPS Studio records what happens." />
+  <meta property="og:description" content="Discover how CPS connects individual character choices with evolving stories, how it connects to Unreal Engine and how CPS Studio records what actually happens." />
   <meta property="og:image" content="https://wojciechhupert.github.io/LelitDistrikt_Website/assets/img/refined/cps-studio-console.webp" />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
   <meta property="twitter:title" content="Lelit Distrikt | Unreal Engine and CPS" />
-  <meta property="twitter:description" content="Discover how the Context Propagation System (CPS) lets characters make their own decisions, how it connects to Unreal Engine and how CPS Studio records what happens." />
+  <meta property="twitter:description" content="Discover how CPS connects individual character choices with evolving stories, how it connects to Unreal Engine and how CPS Studio records what actually happens." />
   <meta property="twitter:image" content="https://wojciechhupert.github.io/LelitDistrikt_Website/assets/img/refined/cps-studio-console.webp" />
 
   <script type="application/ld+json">
@@ -27,7 +27,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lelit Distrikt | Unreal Engine and CPS",
-  "description": "Discover how the Context Propagation System (CPS) lets characters make their own decisions, how it connects to Unreal Engine and how CPS Studio records what happens.",
+  "description": "Discover how CPS connects individual character choices with evolving stories, how it connects to Unreal Engine and how CPS Studio records what actually happens.",
   "url": "https://wojciechhupert.github.io/LelitDistrikt_Website/tech.html"
 }
   </script>
@@ -69,8 +69,8 @@
   <section class="moirai-tech-section">
     <div class="features-inner">
       <p class="section-label reveal">Core System</p>
-      <h2 class="reveal">How residents <em>make their own choices.</em></h2>
-      <p class="reveal" style="margin-bottom:2.5rem">Unreal Engine brings Lelit’s streets and residents to life. Behind the game is <strong>Context Propagation System (CPS)</strong>, a simulation engine for autonomous characters in games and interactive experiences. It simulates each resident’s decisions, guided by their own identity, needs and experience. CPS keeps track of what each person knows. AI language models help characters interpret events and speak; the simulation’s rules determine which actions and changes are possible.</p>
+      <h2 class="reveal">How residents <em>shape a continuing story.</em></h2>
+      <p class="reveal" style="margin-bottom:2.5rem">Unreal Engine brings Lelit’s streets and residents to life. Behind the game is <strong>Context Propagation System (CPS)</strong>, a simulation engine for autonomous characters in games and interactive experiences. It simulates each resident’s decisions, guided by their own identity, needs and experience. CPS keeps track of what each person knows. A story director can introduce new developments grounded in earlier events, within an authored setting and direction. Residents respond according to their own knowledge and motivations; the simulation’s rules determine which changes are possible.</p>
       <div class="arch-diagram reveal" aria-label="Conceptual simulation flow">
         <div class="arch-flow">
           <div class="arch-node input-node"><div class="arch-node-header">01 / ENCOUNTER</div><div class="arch-node-title">The world</div><div class="arch-node-detail"><p>A resident meets someone or notices something happening.</p><div class="node-sub-info">SETTING · PEOPLE AND EVENTS</div></div></div>
@@ -85,8 +85,9 @@
       <div class="tech-deep-grid" style="margin-top:3rem">
         <div class="deep-card reveal"><h3>Individual knowledge</h3><p>One resident may see something for themselves while another hears about it later. Each has their own understanding of what happened.</p><div class="deep-tags"><span>Memory</span><span>Source</span></div></div>
         <div class="deep-card reveal"><h3>Intentions and outcomes</h3><p>Residents make decisions, suggest plans and make promises. CPS keeps track of the difference between what they intend to do and what they actually do.</p><div class="deep-tags"><span>Autonomy</span><span>Follow-through</span></div></div>
-        <div class="deep-card reveal"><h3>How events unfold</h3><p>CPS records who shared information with whom and what happened later, so a creator can follow the development of a situation.</p><div class="deep-tags"><span>Continuity</span><span>Evidence</span></div></div>
+        <div class="deep-card reveal"><h3>A story that develops</h3><p>As events unfold, the director can propose new situations for the simulation to validate and introduce. CPS records the developments separately from each resident’s decisions and actions.</p><div class="deep-tags"><span>Continuity</span><span>Evidence</span></div></div>
       </div>
+      <div class="reveal" style="margin-top:3rem"><h3>One story in development</h3><p>Characters living in an enclosed world discover an artifact that suggests another world exists beyond their own. Their discovery sets a new story in motion.</p><p>In a standalone CPS engine test, the system introduced new documents in response to the developing situation. Residents examined the new evidence, and investigative intentions were recorded. The investigation remained open at this stage. The next milestone is to bring a developing situation like this into a playable Unreal sequence.</p></div>
     </div>
   </section>
   <div class="divider"></div>
@@ -217,7 +218,7 @@
           <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
             <div class="node-header"><h3>More believable encounters</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
             <p class="node-summary">CPS began linking recorded events to what each resident learned and did.</p>
-            <div class="node-details"><ul><li>CPS Studio gained a visual record of events and how information spread.</li><li>In a test without the 3D game running, residents read a notice about a mysterious book and devised their own investigation plan. They had not carried it out by the end of the test.</li><li>Keeping stories coherent over longer periods and helping residents carry out their plans remain priorities.</li></ul></div>
+            <div class="node-details"><ul><li>CPS Studio gained a visual record of events and how information spread.</li><li>Standalone engine tests showed residents developing investigative plans and CPS introducing related evidence as a situation developed. The next phase focuses on coherent follow-through.</li><li>Keeping stories coherent over longer periods and helping residents carry out their plans remain priorities.</li></ul></div>
           </div>
         </div>
         <div class="timeline-node reveal active-node">
@@ -226,7 +227,7 @@
           <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
             <div class="node-header"><h3>Building richer interactions</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
             <p class="node-summary">Today's focus is making CPS more dependable and continuing to build the district.</p>
-            <div class="node-details"><ul><li>Improve how the simulation and Unreal world stay in sync.</li><li>Give players and residents more meaningful ways to interact with their surroundings.</li><li>Test longer sessions and strengthen the connections between encounters.</li></ul></div>
+            <div class="node-details"><ul><li>Improve how the simulation and Unreal world stay in sync.</li><li>Give players and residents more meaningful ways to interact with their surroundings.</li><li>Test longer sessions and strengthen the connections between evolving situations, individual choices and recorded consequences.</li></ul></div>
           </div>
         </div>
         <div class="timeline-node reveal future">
@@ -235,7 +236,7 @@
           <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
             <div class="node-header"><h3>A playable story</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
             <p class="node-summary">The next goal is a playable sequence that demonstrates a meaningful encounter and its consequences.</p>
-            <div class="node-details"><ul><li>Show what residents learn, why they act and what changes.</li><li>Use the experience to guide further development.</li></ul></div>
+            <div class="node-details"><ul><li>Show how residents react to a developing situation, why they act and what changes.</li><li>Use the experience to guide further development.</li></ul></div>
           </div>
         </div>
         <div class="timeline-node reveal future">
