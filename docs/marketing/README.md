@@ -1,6 +1,6 @@
 # Marketing Documents
 
-This folder contains the marketing-facing source documents for `LelitDistrikt2`.
+This folder preserves historical marketing source documents for `LelitDistrikt2`. The May 2026 baseline is superseded; these files must not be used as evidence of the current CPS engine or game. The active public pages are `../../index.html`, `../../experience.html`, `../../tech.html` and `../../pitch.html`. Check the current CPS4 checkout and the existing Obsidian CPS Development summary before revising public claims.
 
 These files are written to help three audiences:
 
@@ -13,7 +13,7 @@ These files are written to help three audiences:
 1. Describe the current product from code and current technical docs, not from older pitch language.
 2. Separate `current state`, `active direction`, and `future ambition`.
 3. Do not present experimental or partially validated systems as if they are consumer-ready.
-4. Use the product name `Lelit Distrikt 2` unless a file is intentionally describing the broader franchise or concept.
+4. Use the product name `Lelit Distrikt` in current public copy. Retain the historical names only when describing the earlier prototype.
 
 ## Recommended Reading Order
 

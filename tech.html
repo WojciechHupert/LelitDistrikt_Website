@@ -70,12 +70,12 @@
     <div class="features-inner">
       <p class="section-label reveal">Core System</p>
       <h2 class="reveal">CPS: the engine <em>of continuity.</em></h2>
-      <p class="reveal" style="margin-bottom:2.5rem">Lelit Distrikt brings together an authored world, Unreal Engine and <strong>CPS</strong>, an independent simulation engine for AI characters and agents. It tracks individual context and information shared between residents. Language models interpret and express; system rules select and validate actions and accepted changes.</p>
+      <p class="reveal" style="margin-bottom:2.5rem">Lelit Distrikt brings together an authored world, Unreal Engine and <strong>CPS</strong>, an independent simulation engine for AI characters and agents. Residents make choices shaped by their identity, needs and experience. CPS tracks what they witness, what they are told and what they overhear. Language models help interpret events and express ideas, while the simulation validates actions and changes to the world.</p>
       <div class="arch-diagram reveal" aria-label="Conceptual simulation flow">
         <div class="arch-flow">
           <div class="arch-node input-node"><div class="arch-node-header">01 / ENCOUNTER</div><div class="arch-node-title">The world</div><div class="arch-node-detail"><p>A resident encounters a person or event in context.</p><div class="node-sub-info">UNREAL · AUTHORED WORLD</div></div></div>
           <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
-          <div class="arch-node logic-node"><div class="arch-node-header">02 / KNOWLEDGE</div><div class="arch-node-title">Actor context</div><div class="arch-node-detail"><p>Observed or attributed information shapes what this resident knows.</p><div class="node-sub-info">CPS · INDIVIDUAL PERSPECTIVE</div></div></div>
+          <div class="arch-node logic-node"><div class="arch-node-header">02 / KNOWLEDGE</div><div class="arch-node-title">Actor context</div><div class="arch-node-detail"><p>What a resident witnesses, hears or learns is recorded with its source.</p><div class="node-sub-info">CPS · INDIVIDUAL PERSPECTIVE</div></div></div>
           <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
           <div class="arch-node core-node"><div class="arch-node-header">03 / CHOICE</div><div class="arch-node-title">Validated action</div><div class="arch-node-detail"><p>Rules constrain available actions and validate proposed changes.</p><div class="node-sub-info">CPS · SIMULATION AUTHORITY</div></div></div>
           <div class="arch-arrow" aria-hidden="true"><svg viewBox="0 0 60 20"><path class="flow-line" d="M0 10 L45 10" stroke="currentColor" stroke-width="1" fill="none" stroke-dasharray="4 4"/><polygon points="45,7 55,10 45,13" fill="currentColor" opacity=".6"/></svg></div>
@@ -83,21 +83,21 @@
         </div>
       </div>
       <div class="tech-deep-grid" style="margin-top:3rem">
-        <div class="deep-card reveal"><h3>Individual knowledge</h3><p>Residents can have experiences and attributed information their neighbours do not. A claim is not automatically a world fact.</p><div class="deep-tags"><span>Memory</span><span>Provenance</span></div></div>
-        <div class="deep-card reveal"><h3>Intentions and outcomes</h3><p>Routines, commitments and local choices are distinguished from what actually happens.</p><div class="deep-tags"><span>Autonomy</span><span>Validation</span></div></div>
-        <div class="deep-card reveal"><h3>Context and consequence</h3><p>Events can inform later behaviour. The system keeps a trace of what occurred and provides a way to inspect the context behind an interaction.</p><div class="deep-tags"><span>Continuity</span><span>Evidence</span></div></div>
+        <div class="deep-card reveal"><h3>Individual knowledge</h3><p>Residents can witness, receive or overhear different accounts of an event. Their individual knowledge stays separate from what actually happened.</p><div class="deep-tags"><span>Memory</span><span>Provenance</span></div></div>
+        <div class="deep-card reveal"><h3>Intentions and outcomes</h3><p>Residents can make their own decisions, propose plans and form commitments. CPS distinguishes those intentions from actions that have taken place.</p><div class="deep-tags"><span>Autonomy</span><span>Validation</span></div></div>
+        <div class="deep-card reveal"><h3>Context and consequence</h3><p>The system records how information moves between residents and connects it to later events. A conversation can be traced through the evidence that supports it.</p><div class="deep-tags"><span>Continuity</span><span>Evidence</span></div></div>
       </div>
     </div>
   </section>
   <div class="divider"></div>
   <section class="enclosure">
-    <div class="reveal"><h2>Unreal Engine: <em>the embodied world</em></h2><p>Unreal Engine 5 provides the visual and physical setting, with MetaHuman characters, C++ and Blueprints for interaction. The existing CPS bridge connects simulation state with Unreal presentation. We are refining that connection to support richer player and environmental interaction, with observable consequences.</p><p>Lelit is where the player experiences the society; CPS is the standalone system that supports its behaviour.</p></div>
+    <div class="reveal"><h2>Unreal Engine: <em>the embodied world</em></h2><p>Unreal Engine 5 provides the visual and physical setting, with MetaHuman characters, C++ and Blueprints for interaction. The existing CPS bridge supports character movement, posture, spoken dialogue and typed player requests. We are refining how residents and players can interact with their surroundings.</p><p>Lelit is where the player experiences the society; CPS is the standalone system that supports its behaviour.</p></div>
     <div class="enclosure-img circle"><img src="assets/img/refined/day.webp" alt="Lelit Distrikt in Unreal Engine" width="1280" height="760" loading="lazy" decoding="async" class="reveal"></div>
   </section>
   <div class="divider"></div>
   <section class="enclosure">
     <div class="reveal"><img src="assets/img/refined/cps-studio-console.webp" alt="CPS Studio simulation console showing resident choices and timeline" width="1560" height="1238" style="width:100%;height:auto;border-radius:4px" loading="lazy" decoding="async"></div>
-    <div class="reveal"><h2>CPS Studio: <em>behind the scenes</em></h2><p>The browser-based workspace exposes the map, conversations, residents’ perspectives, plans and events. It allows a creator to follow what occurred and investigate the context behind an interaction.</p><p><a href="https://shapeseeds.com/en/portfolio/moirai-studio/" style="color:inherit;text-decoration:underline">Explore CPS Studio</a> · <a href="https://contextpropagationsystem.com/" style="color:inherit;text-decoration:underline">CPS technical resources</a>.</p></div>
+    <div class="reveal"><h2>CPS Studio: <em>behind the scenes</em></h2><p>The browser-based workspace shows the map, conversations, residents’ perspectives, plans and events. Its Cause-and-Effect Ledger traces recorded encounters and information through an interactive 3D or 2D view. A creator can inspect events in sequence and investigate what each resident knew.</p><p><a href="https://shapeseeds.com/en/portfolio/moirai-studio/" style="color:inherit;text-decoration:underline">Explore CPS Studio</a> · <a href="https://contextpropagationsystem.com/" style="color:inherit;text-decoration:underline">CPS technical resources</a>.</p></div>
   </section>
   <div class="divider"></div>
   <section class="tech-stack-section">
@@ -107,9 +107,9 @@
       <div class="stack-item"><div class="stack-badge">UE</div><div class="stack-content"><h4>Unreal Engine 5</h4><p>World building, presentation, character embodiment and interaction.</p></div></div>
       <div class="stack-item"><div class="stack-badge">MH</div><div class="stack-content"><h4>MetaHuman</h4><p>Human character representation in the district.</p></div></div>
       <div class="stack-item"><div class="stack-badge">C++</div><div class="stack-content"><h4>C++ &amp; Blueprints</h4><p>Gameplay and presentation components, connected to the simulation.</p></div></div>
-      <div class="stack-item"><div class="stack-badge">CPS</div><div class="stack-content"><h4>Context Propagation System</h4><p>Persistent social state, knowledge, decisions and recorded events.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">CPS</div><div class="stack-content"><h4>Context Propagation System</h4><p>Autonomous characters, source-linked knowledge, validated actions and recorded events.</p></div></div>
       <div class="stack-item"><div class="stack-badge">LLM</div><div class="stack-content"><h4>Configurable model providers</h4><p>Local or hosted language models assist expression and interpretation.</p></div></div>
-      <div class="stack-item"><div class="stack-badge">ST</div><div class="stack-content"><h4>CPS Studio</h4><p>Browser-based simulation operation, event inspection and review.</p></div></div>
+      <div class="stack-item"><div class="stack-badge">ST</div><div class="stack-content"><h4>CPS Studio</h4><p>Simulation operation, causal event inspection and replay.</p></div></div>
     </div>
   </section>
   <div class="divider"></div>
@@ -216,8 +216,8 @@
           <div class="node-dot"></div>
           <div class="node-content expandable" tabindex="0" role="button" aria-expanded="false">
             <div class="node-header"><h3>More believable encounters</h3><div class="expand-icon" aria-hidden="true"><span></span><span></span></div></div>
-            <p class="node-summary">Development focused on making conversations, memories and decisions more dependable.</p>
-            <div class="node-details"><ul><li>Characters' knowledge and actual actions were tracked more carefully.</li><li>Recorded simulations and tests helped reveal problems and improve reliability.</li><li>The game is still in development.</li></ul></div>
+            <p class="node-summary">CPS gained a causal record of how information and events affect individual residents.</p>
+            <div class="node-details"><ul><li>Studio gained a Cause-and-Effect Ledger to inspect events and the circulation of information.</li><li>In a standalone mystery simulation, six residents inspected a new clue. The residents devised an investigation plan of their own, without an authored script for it.</li><li>Longer narrative continuity and the follow-through of plans remain in development.</li></ul></div>
           </div>
         </div>
         <div class="timeline-node reveal active-node">
